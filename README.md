@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:0f172a&height=120&section=header&text=Hi,%20I'm%20Narusorn%20Ruengchot&fontSize=28&fontColor=ffffff&fontAlignY=38&desc=3rd-Year%20Digital%20Science%20and%20Technology%20Student%20%7C%20Kasetsart%20University,%20Sriracha&descAlignY=62&descSize=13&descColor=cbd5e1" alt="Header Banner" />
   <br>
   <a href="mailto:narusorn.ru@ku.th">
-    <img src="https://img.shields.io/badge/Email-narusorn.ru@ku.th-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-narusorn.ru@ku.th-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
@@ -16,11 +16,11 @@
 
 ### Projects
 
-| Project | Description | Tools |
-| :--- | :--- | :--- |
-| **AI-Based Traffic Flow and Congestion Analysis System** | A web application for detecting, tracking, and counting vehicles to analyze traffic flow and congestion. | `React` `Vite` `JavaScript` `FastAPI` `WebSocket` `Firebase` `OpenCV` `PyTorch` `YOLO` |
-| **NewGen NewMe** | An AI-powered health web application featuring a BMI calculator, personalized nutrition and workout planner, and a food calorie scanner. | Web & AI Application |
-| **Used-Car Inventory Management System** | A web system for managing used-car stock, supporting buying/selling records and CRUD operations (add, edit, delete, and search). | Database & Web System |
+| Project | Description |
+| :--- | :--- |
+| **AI-Based Traffic Flow and Congestion Analysis System** | A web application for detecting, tracking, and counting vehicles to analyze traffic flow and congestion. |
+| **NewGen NewMe** | An AI-powered health web application featuring a BMI calculator, personalized nutrition and workout planner, and a food calorie scanner. |
+| **Used-Car Inventory Management System** | A web system for managing used-car stock, supporting buying/selling records and CRUD operations (add, edit, delete, and search). |
 
 ---
 
